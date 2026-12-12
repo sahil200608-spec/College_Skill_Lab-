@@ -1,0 +1,6 @@
+{
+  "name": "LedgerParse — Invoice & Receipt Extractor",
+  "description": "AI-powered invoice and receipt data extraction workbench with schema validation, math mismatch detection, inline editing, CSV export, and field-level accuracy benchmarking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

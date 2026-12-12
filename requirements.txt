@@ -1,0 +1,25 @@
+# LedgerParse Dependency & Environment Manifest
+# Note: This is a Node.js + TypeScript application.
+# Install all packages using: npm install (reads package.json)
+# Runtime: Node.js >= 22.14.0 | Env: GEMINI_API_KEY
+
+# Core Runtime & AI Extraction
+@google/genai>=3.9.0
+zod>=4.6.7
+unpdf>=3.0.0
+express>=4.21.2
+dotenv>=17.2.3
+
+# Frontend & Build
+react>=19.0.1
+react-dom>=19.0.1
+vite>=8.3.0
+tailwindcss>=4.3.3
+@tailwindcss/vite>=4.3.3
+@vitejs/plugin-react>=6.1.1
+lucide-react>=0.546.0
+motion>=12.23.24
+
+# TypeScript & Tooling
+typescript>=7.0.2
+tsx>=4.21.0
